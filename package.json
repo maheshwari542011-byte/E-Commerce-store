@@ -1,0 +1,24 @@
+{
+  "name": "ecommerce-store",
+  "version": "1.0.0",
+  "description": "Full-stack E-commerce Store with HTML/CSS/JS frontend, Node.js + Express backend, and SQLite database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/api.test.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "express",
+    "sqlite",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.1.0"
+  }
+}
